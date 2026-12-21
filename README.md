@@ -1,55 +1,120 @@
-# python_learning_journey
-My learning journey in Python 
-# Python Learning Journey 🐍
+# Affective Computing Journey
 
-Welcome to my Python Learning Journey!
+Welcome to my Affective Computing learning journey!
 
-I am a Computer Engineering student starting my journey into Python programming as the foundation for exploring Artificial Intelligence, Machine Learning, and eventually Affective Computing.
+I am a second-year Computer Engineering student interested in Artificial Intelligence, Machine Learning and Affective Computing.
 
-This repository documents my learning process, coding practice, experiments, and progress as I develop my programming skills.
+This repository documents my progress as I learn the technical foundations of AI, explore research papers, practise programming and gradually build projects related to understanding human emotions through technology.
 
-## 🎯 Learning Objectives
+My goal is to develop a strong foundation in AI and Machine Learning and eventually work on research-oriented projects in Affective Computing.
 
-- Build strong foundations in Python programming.
-- Understand programming concepts through practical implementation.
-- Develop problem-solving and logical thinking skills.
-- Practice writing clean and readable Python code.
-- Prepare for Machine Learning and Artificial Intelligence.
+## What is Affective Computing?
 
-## 📚 Topics I Am Learning
+Affective Computing is an area of computing that focuses on recognising, interpreting and responding to human emotions.
 
-- Python Fundamentals
-- Variables and Data Types
-- Conditional Statements
-- Loops
-- Functions
-- Data Structures
-- Object-Oriented Programming
-- File Handling
-- Python Libraries
-- NumPy and Pandas
+I am particularly interested in exploring how artificial intelligence can analyse emotional information from different sources, such as:
 
-## 🚀 My Learning Goals
+- Text and language
+- Speech and voice patterns
+- Facial expressions
+- Other behavioural signals
 
-1. Become comfortable with Python programming.
-2. Solve programming problems regularly.
-3. Build small projects using Python.
-4. Learn libraries used in data science and AI.
-5. Build a foundation for Machine Learning and Affective Computing.
+## My Learning Roadmap
 
-## 📈 Progress Tracker
+I am following a step-by-step learning approach.
 
-- [ ] Python Basics
-- [ ] Conditional Statements and Loops
-- [ ] Functions
-- [ ] Data Structures
-- [ ] Object-Oriented Programming
-- [ ] File Handling
-- [ ] NumPy and Pandas
-- [ ] Beginner Python Projects
+### 1. Python Programming
+- Python fundamentals
+- Functions, loops and data structures
+- Strings and dictionaries
+- Modules and libraries
+- Problem-solving with Python
 
-## 🌱 Learning in Public
+### 2. Data Analysis and Numerical Computing
+- NumPy
+- Pandas
+- Matplotlib
+- Working with datasets
+- Data visualisation
 
-I believe in learning by building, practicing, and documenting my progress.
+### 3. Mathematics and Machine Learning
+- Statistics and Probability
+- Linear Algebra
+- Machine Learning fundamentals
+- Supervised and Unsupervised Learning
+- Model evaluation
 
-This repository will grow alongside my skills. Every exercise, experiment, and project is a step forward.
+### 4. Deep Learning and AI
+- Neural Networks
+- PyTorch
+- Natural Language Processing
+- Computer Vision
+- Speech Processing
+
+### 5. Affective Computing
+- Emotion Recognition
+- Speech Emotion Recognition
+- Text-based Emotion Recognition
+- Facial Expression Analysis
+- Multimodal Emotion Recognition
+
+### 6. Research and Projects
+- Reading and analysing research papers
+- Understanding existing methodologies
+- Exploring research questions
+- Building practical projects
+- Documenting experiments and findings
+
+## Repository Structure
+
+```text
+affective-computing-journey/
+│
+├── python/
+│   ├── basics/
+│   └── numpy/
+│
+├── machine_learning/
+│
+├── projects/
+│
+├── research_papers/
+│
+└── README.md
+```
+
+The repository will grow as I progress through different topics and projects.
+
+## Research Paper Reading
+
+I am also building the habit of reading research papers to understand the foundations of Affective Computing.
+
+My first reading is based on the work of Rosalind W. Picard on Affective Computing.
+
+I document important concepts, my understanding, questions and possible research directions in the `research_papers` section.
+
+## Tools and Technologies
+
+**Currently learning:**
+- Python
+- NumPy
+- SQL
+- Git and GitHub
+
+**Planning to explore:**
+- Pandas
+- Matplotlib
+- Scikit-learn
+- PyTorch
+- OpenCV
+- Librosa
+
+## My Goal
+
+I want to understand how AI can be used to study human emotional signals and improve human-computer interaction.
+
+This repository is a record of my learning process, experiments, mistakes, discoveries and projects as I work towards that goal.
+
+**Learning step by step. Building consistently. Exploring the intersection of AI and human emotions.**
+
+
