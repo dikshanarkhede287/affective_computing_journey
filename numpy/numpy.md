@@ -82,3 +82,113 @@ For an array with 3 rows and 4 columns:
 - `shape` = (3, 4)
 - `size` = 12
 
+---
+
+# NumPy : Array Indexing and Slicing
+
+## 1. Array Indexing
+
+**Definition:** Array indexing is the process of accessing individual elements from an array using their position (index).
+
+- NumPy indexing starts from 0.
+- The first element has index 0.
+- The second element has index 1.
+- Elements can be accessed using square brackets `[]`.
+
+**Example:** `arr[0]` accesses the first element.
+
+## 2. Negative Indexing
+
+**Definition:** Negative indexing is used to access array elements starting from the end of an array.
+
+- `-1` represents the last element.
+- `-2` represents the second-last element.
+
+It is useful when we want to access elements from the end without knowing the total length of the array.
+
+## 3. Array Slicing
+
+**Definition:** Array slicing is used to extract a portion or range of elements from an array.
+
+**Syntax:**
+
+`array[start:stop:step]`
+
+Where:
+
+- **Start:** Index from which slicing begins (included).
+- **Stop:** Index where slicing ends (excluded).
+- **Step:** Number of positions to move between selected elements.
+
+### Common slicing operations
+
+| Syntax | Purpose |
+|---|---|
+| `arr[:3]` | Selects the first three elements |
+| `arr[2:]` | Selects elements from index 2 to the end |
+| `arr[::2]` | Selects every second element |
+| `arr[1:5:2]` | Selects elements from index 1, stopping before 5, with step 2 |
+
+## 4. 2D Array Indexing
+
+**Definition:** 2D array indexing is used to access individual elements in a two-dimensional array using row and column positions.
+
+**Syntax:**
+
+`array[row_index, column_index]`
+
+- Row indexing starts from 0.
+- Column indexing starts from 0.
+- Both positions are specified inside square brackets.
+
+### Accessing rows and columns
+
+- `arr[0]` – Accesses the first row.
+- `arr[:, 1]` – Accesses the second column.
+- `arr[1, 2]` – Accesses the element in the second row and third column.
+
+**Note:** The colon `:` represents all elements along that dimension.
+
+---
+
+## 5. 2D Array Slicing
+
+**Definition:** 2D array slicing is used to select a specific range of rows and columns from a two-dimensional array.
+
+**Syntax:**
+
+`array[row_start:row_stop, column_start:column_stop]`
+
+- The first range selects rows.
+- The second range selects columns.
+- The starting index is included.
+- The stopping index is excluded.
+
+### Examples
+
+- `arr[:2, :]` – Selects the first two rows and all columns.
+- `arr[:, 1:]` – Selects all rows and columns from index 1 onwards.
+- `arr[:, 0]` – Selects the first column.
+
+## 6. Updating Array Elements
+
+**Definition:** Updating an array means changing the value of one or more existing elements using their index or slice.
+
+### Updating a single element
+
+`arr[1] = 100`
+
+Changes the element at index 1 to 100.
+
+### Updating a 2D array element
+
+`arr[1, 2] = 99`
+
+Changes the element at the second row and third column to 99.
+
+### Updating multiple elements
+
+`arr[1:4] = 0`
+
+Replaces the elements at indexes 1, 2 and 3 with zero.
+
