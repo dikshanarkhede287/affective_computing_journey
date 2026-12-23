@@ -192,3 +192,131 @@ Changes the element at the second row and third column to 99.
 
 Replaces the elements at indexes 1, 2 and 3 with zero.
 
+
+
+
+# 3: Array Operations and Mathematical Functions
+
+## 1. Arithmetic Operations
+
+NumPy allows us to perform arithmetic operations directly on array elements.
+
+Common arithmetic operators:
+
+| Operator | Operation | Example |
+|---|---|---|
+| `+` | Addition | `arr + 5` |
+| `-` | Subtraction | `arr - 5` |
+| `*` | Multiplication | `arr * 2` |
+| `/` | Division | `arr / 2` |
+| `%` | Modulus (remainder) | `arr % 3` |
+| `**` | Exponentiation | `arr ** 2` |
+
+These operations are performed element-wise.
+
+## 2. Operations Between Two Arrays
+
+NumPy allows arithmetic operations between two arrays.
+
+Example:
+
+```python
+a = np.array([10, 20, 30])
+b = np.array([1, 2, 3])
+
+print(a + b)
+print(a - b)
+print(a * b)
+print(a / b)
+```
+
+The operations are performed between corresponding elements.
+
+## 3. Comparison Operations
+
+Comparison operators compare array elements and return Boolean values (`True` or `False`).
+
+| Operator | Meaning |
+|---|---|
+| `>` | Greater than |
+| `<` | Less than |
+| `==` | Equal to |
+| `!=` | Not equal to |
+| `>=` | Greater than or equal to |
+| `<=` | Less than or equal to |
+
+Example:
+
+```python
+arr = np.array([10, 20, 30, 40])
+
+print(arr > 20)
+```
+
+Output:
+
+```text
+[False False True True]
+```
+
+## 4. Aggregate Functions
+
+Aggregate functions perform calculations on array elements and return a single value.
+
+| Function | Description |
+|---|---|
+| `np.sum()` | Calculates the sum |
+| `np.mean()` | Calculates the average |
+| `np.median()` | Finds the median |
+| `np.min()` | Finds the minimum value |
+| `np.max()` | Finds the maximum value |
+
+Example:
+
+```python
+arr = np.array([10, 20, 30, 40, 50])
+
+print(np.sum(arr))
+print(np.mean(arr))
+print(np.median(arr))
+print(np.min(arr))
+print(np.max(arr))
+```
+
+## 5. Statistical Functions
+
+NumPy provides statistical functions to understand numerical data.
+
+- `np.std()` – Calculates standard deviation. It measures how spread out the values are from the mean.
+- `np.var()` – Calculates variance, which is the average squared deviation from the mean.
+
+Relationship:
+
+Variance = (Standard Deviation)²
+
+These functions are useful in statistical analysis and machine learning.
+
+## 6. Boolean Filtering
+
+Boolean filtering is used to select array elements that satisfy a given condition.
+
+Example:
+
+```python
+arr = np.array([10, 20, 30, 40, 50])
+
+result = arr[arr > 25]
+
+print(result)
+```
+
+Output:
+
+```text
+[30 40 50]
+```
+
+Only elements satisfying the condition are selected.
+
+
+
