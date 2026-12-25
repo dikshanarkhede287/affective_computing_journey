@@ -318,5 +318,54 @@ Output:
 
 Only elements satisfying the condition are selected.
 
+##  4: Reshaping and Broadcasting
+
+### 1. Reshape
+`reshape()` changes the shape of an array without changing its elements.
+
+- The total number of elements must remain the same.
+
+### 2. Flatten and Ravel
+Both convert a multidimensional array into a 1D array.
+
+- `flatten()` returns a copy.
+- `ravel()` returns a view when possible.
+
+### 3. Concatenate
+`np.concatenate()` joins two or more arrays.
+
+- `axis=0`: joins vertically (rows).
+- `axis=1`: joins horizontally (columns).
+
+### 4. Stacking
+- `np.vstack()`: stacks arrays vertically.
+- `np.hstack()`: stacks arrays horizontally.
+
+### 5. Broadcasting
+Broadcasting allows NumPy to perform operations on arrays with compatible but different shapes.
+
+**Application:** Simplifies mathematical operations on arrays of different shapes.
+
+---
+
+## 5. Random Numbers
+
+### 1. Random Module
+`np.random` is used to generate random numbers and arrays.
+
+### 2. Random Decimals
+`np.random.random()` generates random decimal values between 0 (inclusive) and 1 (exclusive).
+
+### 3. Random Integers
+`np.random.randint()` generates random integers within a specified range. The ending value is excluded.
+
+### 4. Random Generator
+`np.random.default_rng()` creates a random number generator.
+
+### 5. Random Seed
+A seed helps reproduce the same sequence of random numbers.
+
+**Application:** Random numbers are useful for simulations, sample datasets, testing and machine learning experiments.
+
 
 
