@@ -41,3 +41,47 @@ df = pd.DataFrame(data)
 
 print("\nStudent DataFrame:")
 print(df)
+
+# DAY 2: DATAFRAME PROPERTIES
+
+
+
+data = {
+    "Name": ["Amit", "Riya", "Neha"],
+    "Age": [20, 19, 21],
+    "Marks": [85.5, 92.0, 78.5]
+}
+
+df = pd.DataFrame(data)
+
+print("DataFrame:")
+print(df)
+
+print("\nShape:")
+print(df.shape)
+
+print("\nSize:")
+print(df.size)
+
+print("\nColumns:")
+print(df.columns)
+
+print("\nIndex:")
+print(df.index)
+
+print("\nData Types:")
+print(df.dtypes)
+
+# Selecting columns
+print(df["Name"])
+
+# Selecting multiple columns
+print(df[["Name", "Marks"]])
+
+# Selecting rows
+print(df.loc[1])
+print(df.iloc[2])
+
+# Selecting a specific value
+print(df.loc[1, "Marks"])
+print(df.iloc[2, 1])
