@@ -64,3 +64,42 @@ Pandas helps organise and analyse emotion datasets containing text, labels, spea
 - `iloc` uses integer positions, while `loc` uses labels.
 
 **Application:** DataFrame properties and selection help explore datasets and extract relevant information for data analysis and machine learning.
+
+## Day 3: Filtering, Sorting and Missing Values
+
+### 1. Filtering Rows
+Filtering selects rows that satisfy a given condition.
+
+`df[df["Marks"] > 85]`
+
+### 2. Comparison Operators
+- `>` – Greater than
+- `<` – Less than
+- `==` – Equal to
+- `!=` – Not equal to
+- `>=` – Greater than or equal to
+- `<=` – Less than or equal to
+
+### 3. Multiple Conditions
+- `&` – AND: Both conditions must be True.
+- `|` – OR: At least one condition must be True.
+- `~` – NOT: Reverses a condition.
+
+Use parentheses around individual conditions.
+
+### 4. Sorting Data
+`sort_values()` arranges rows based on column values.
+
+- `ascending=True` – Smallest to largest.
+- `ascending=False` – Largest to smallest.
+- `by` – Specifies the column used for sorting.
+
+### 5. Handling Missing Values
+- `isnull()` – Identifies missing values.
+- `dropna()` – Removes rows containing missing values by default.
+- `fillna()` – Replaces missing values with specified values.
+
+### 6. Importance in Data Analysis
+Filtering, sorting and handling missing values help organise datasets and prepare clean, relevant data for machine learning.
+
+**Application in Affective Computing:** These operations help filter emotion records, sort prediction confidence and identify incomplete emotion datasets.

@@ -85,3 +85,44 @@ print(df.iloc[2])
 # Selecting a specific value
 print(df.loc[1, "Marks"])
 print(df.iloc[2, 1])
+
+import pandas as pd
+
+# Create student dataset
+data = {
+    "Name": ["Amit", "Riya", "Neha", "Rahul", "Priya"],
+    "Age": [20, 19, 21, 20, 19],
+    "Marks": [85, 92, 78, 88, 95]
+}
+
+df = pd.DataFrame(data)
+
+# 1. Students scoring above 85
+print("\nStudents scoring above 85:")
+print(df[df["Marks"] > 85])
+
+# 2. Students aged 20
+print("\nStudents aged 20:")
+print(df[df["Age"] == 20])
+
+# 3. Students aged above 19 AND marks above 80
+print("\nStudents satisfying both conditions:")
+print(df[(df["Age"] > 19) & (df["Marks"] > 80)])
+
+# 4. Sort marks in descending order
+print("\nMarks in descending order:")
+print(df.sort_values(by="Marks", ascending=False))
+
+# 5. Add a missing value
+df.loc[2, "Marks"] = None
+
+print("\nDataset with missing values:")
+print(df)
+
+# 6. Check missing values
+print("\nMissing values:")
+print(df.isnull())
+
+# 7. Replace missing values
+print("\nAfter filling missing values:")
+print(df.fillna(0))
