@@ -103,3 +103,28 @@ Use parentheses around individual conditions.
 Filtering, sorting and handling missing values help organise datasets and prepare clean, relevant data for machine learning.
 
 **Application in Affective Computing:** These operations help filter emotion records, sort prediction confidence and identify incomplete emotion datasets.
+
+## Day 4: Grouping and Aggregation
+
+### 1. Grouping Data
+`groupby()` groups rows based on common values in a column.
+
+Example: `df.groupby("Department")`
+
+### 2. Aggregation Functions
+- `count()` – Counts non-missing values.
+- `sum()` – Calculates the total.
+- `mean()` – Calculates the average.
+- `min()` – Finds the smallest value.
+- `max()` – Finds the largest value.
+
+### 3. Aggregation Using agg()
+`agg()` applies multiple aggregation functions together.
+
+Example:
+`df.groupby("Department")["Marks"].agg(["count", "mean", "min", "max"])`
+
+### 4. Importance in Data Analysis
+Grouping and aggregation help summarise large datasets and compare different categories.
+
+**Application in Affective Computing:** These functions can summarise emotion categories, count observations and calculate average model prediction confidence.

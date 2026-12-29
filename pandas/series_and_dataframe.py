@@ -86,7 +86,7 @@ print(df.iloc[2])
 print(df.loc[1, "Marks"])
 print(df.iloc[2, 1])
 
-import pandas as pd
+
 
 # Create student dataset
 data = {
@@ -126,3 +126,42 @@ print(df.isnull())
 # 7. Replace missing values
 print("\nAfter filling missing values:")
 print(df.fillna(0))
+
+
+#day 4
+
+# Create student dataset
+data = {
+    "Name": ["Amit", "Riya", "Neha", "Rahul", "Priya"],
+    "Department": ["Computer", "IT", "Computer", "IT", "Computer"],
+    "Marks": [85, 92, 78, 88, 95]
+}
+
+df = pd.DataFrame(data)
+
+print("STUDENT DATA")
+print(df)
+
+# 1. Count students in each department
+print("\nStudent Count:")
+print(df.groupby("Department")["Name"].count())
+
+# 2. Total marks by department
+print("\nTotal Marks:")
+print(df.groupby("Department")["Marks"].sum())
+
+# 3. Average marks by department
+print("\nAverage Marks:")
+print(df.groupby("Department")["Marks"].mean())
+
+# 4. Highest marks by department
+print("\nHighest Marks:")
+print(df.groupby("Department")["Marks"].max())
+
+# 5. Complete department summary
+print("\nDepartment Summary:")
+print(
+    df.groupby("Department")["Marks"].agg(
+        ["count", "mean", "min", "max"]
+    )
+)
