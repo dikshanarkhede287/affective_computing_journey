@@ -165,3 +165,41 @@ print(
         ["count", "mean", "min", "max"]
     )
 )
+
+#day 5
+
+# 1. Create student dataset
+data = {
+    "Name": ["Amit", "Riya", "Neha", "Rahul", "Priya"],
+    "Age": [20, 19, 21, 20, 19],
+    "Marks": [85, 92, 78, 88, 95]
+}
+
+df = pd.DataFrame(data)
+
+# 2. Save DataFrame as CSV
+df.to_csv("students.csv", index=False)
+
+print("Dataset saved successfully!")
+
+# 3. Read CSV file
+students = pd.read_csv("students.csv")
+
+print("\nComplete Dataset:")
+print(students)
+
+# 4. Display first two records
+print("\nFirst Two Records:")
+print(students.head(2))
+
+# 5. Display last two records
+print("\nLast Two Records:")
+print(students.tail(2))
+
+# 6. Display dataset information
+print("\nDataset Information:")
+students.info()
+
+# 7. Display statistical summary
+print("\nStatistical Summary:")
+print(students.describe())

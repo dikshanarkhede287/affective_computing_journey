@@ -128,3 +128,29 @@ Example:
 Grouping and aggregation help summarise large datasets and compare different categories.
 
 **Application in Affective Computing:** These functions can summarise emotion categories, count observations and calculate average model prediction confidence.
+
+## Day 5: Reading and Writing CSV Files
+
+### 1. CSV Files
+CSV stands for Comma-Separated Values. It is a file format used to store tabular data.
+
+### 2. Reading CSV Files
+`pd.read_csv("students.csv")` reads a CSV file and loads it into a DataFrame.
+
+### 3. Writing CSV Files
+`df.to_csv("students.csv", index=False)` saves a DataFrame as a CSV file.
+
+- `index=False` prevents row indexes from being saved.
+
+### 4. Viewing Records
+- `head()` – Displays the first five rows by default.
+- `tail()` – Displays the last five rows by default.
+
+### 5. Dataset Information
+- `info()` – Displays column names, data types, non-null counts and memory usage.
+- `describe()` – Provides statistical summaries of numerical columns, such as count, mean, standard deviation, minimum and maximum.
+
+### 6. Importance in Data Analysis
+These functions help load, inspect, understand and save datasets.
+
+**Application in Affective Computing:** CSV handling helps work with emotion datasets, inspect their features and prepare data for machine learning.
