@@ -203,3 +203,32 @@ students.info()
 # 7. Display statistical summary
 print("\nStatistical Summary:")
 print(students.describe())
+
+import pandas as pd
+
+data = {
+    "Name": ["Riya", "Amit", "Riya", "Neha", "Amit"],
+    "Marks": [90, 75, 90, 85, 75],
+    "Age": [19, 20, 19, 21, 20]
+}
+
+df = pd.DataFrame(data)
+
+print("Original Data:")
+print(df)
+
+print("\nDuplicate Records:")
+print(df.duplicated())
+
+df = df.drop_duplicates()
+
+print("\nAfter Removing Duplicates:")
+print(df)
+
+df.rename(columns={"Marks": "Score"}, inplace=True)
+
+print("\nAfter Renaming Column:")
+print(df)
+
+print("\nData Types:")
+print(df.dtypes)

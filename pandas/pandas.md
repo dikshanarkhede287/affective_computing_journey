@@ -154,3 +154,35 @@ CSV stands for Comma-Separated Values. It is a file format used to store tabular
 These functions help load, inspect, understand and save datasets.
 
 **Application in Affective Computing:** CSV handling helps work with emotion datasets, inspect their features and prepare data for machine learning.
+
+
+### 1. Detecting Duplicates
+- `duplicated()` – Identifies duplicate rows.
+- Returns `True` for duplicate records and `False` otherwise.
+
+### 2. Removing Duplicates
+- `drop_duplicates()` – Removes duplicate rows.
+- `inplace=True` – Modifies the original DataFrame.
+
+### 3. Renaming Columns
+`rename()` changes column names.
+
+Example:
+`df.rename(columns={"Marks": "Score"})`
+
+### 4. Changing Data Types
+`astype()` converts a column into a specified data type.
+
+Example:
+`df["Marks"].astype(int)`
+
+### 5. Cleaning Text
+- `str.strip()` – Removes extra spaces at the beginning and end.
+- `str.lower()` – Converts text to lowercase.
+- `str.upper()` – Converts text to uppercase.
+- `str.title()` – Capitalises the first letter of each word.
+
+### 6. Importance in Data Analysis
+Data cleaning improves dataset consistency and helps prepare reliable data for machine learning.
+
+**Application in Affective Computing:** Cleaning emotion datasets helps standardise text labels, remove duplicate records and prepare data for analysis.
