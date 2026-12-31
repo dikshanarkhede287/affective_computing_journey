@@ -186,3 +186,40 @@ Example:
 Data cleaning improves dataset consistency and helps prepare reliable data for machine learning.
 
 **Application in Affective Computing:** Cleaning emotion datasets helps standardise text labels, remove duplicate records and prepare data for analysis.
+
+## Day 7: Combining DataFrames
+
+### 1. Concatenation
+`pd.concat()` combines two or more DataFrames.
+
+- `axis=0` – Combines vertically (rows).
+- `axis=1` – Combines horizontally (columns).
+- `ignore_index=True` – Resets row indexes.
+
+### 2. Merging DataFrames
+`pd.merge()` combines DataFrames using a common column.
+
+Example:
+`pd.merge(df1, df2, on="ID")`
+
+### 3. Types of Merge
+- **Inner:** Keeps matching records from both DataFrames.
+- **Left:** Keeps all records from the left DataFrame.
+- **Right:** Keeps all records from the right DataFrame.
+- **Outer:** Keeps all records from both DataFrames.
+
+Use `how` to specify the merge type.
+
+### 4. Joining DataFrames
+`df1.join(df2)` combines DataFrames using their indexes by default.
+
+### 5. Difference Between concat(), merge() and join()
+
+- `concat()` – Combines DataFrames along rows or columns.
+- `merge()` – Combines DataFrames using common columns or keys.
+- `join()` – Usually combines DataFrames using indexes.
+
+### 6. Importance in Data Analysis
+Combining DataFrames helps bring information from different datasets into one place.
+
+**Application in Affective Computing:** Student, text, speaker and emotion-label datasets can be combined for further analysis and machine learning.
